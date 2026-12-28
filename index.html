@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduBridge — Academics, Hands-On Learning, Opportunities &amp; Careers</title>
+  <meta name="description" content="EduBridge bridges university academics, hands-on courses across 11 disciplines, verified scholarships &amp; SIWES/internships, career tools, and a thriving student community." />
+
+  <!-- Fonts (graceful system fallback when offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Core Stylesheets -->
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/modules.css" />
+</head>
+<body>
+  <!-- Dynamic Application Root -->
+  <div id="app"></div>
+
+  <!-- Global Modal Root -->
+  <div id="modal-root"></div>
+
+  <!-- Global Notification Popover Root -->
+  <div id="notif-root"></div>
+
+  <!-- Global Toast Container -->
+  <div id="toast-root" class="toast-container" aria-live="polite"></div>
+
+  <!-- Scripts (ordered, zero build step required) -->
+  <script src="js/icons.js"></script>
+  <script src="js/utils.js"></script>
+
+  <!-- Data Catalogs -->
+  <script src="js/data/courses.js"></script>
+  <script src="js/data/opportunities.js"></script>
+  <script src="js/data/careers.js"></script>
+  <script src="js/data/community.js"></script>
+
+  <!-- Persistent State Store -->
+  <script src="js/store.js"></script>
+
+  <!-- Views -->
+  <script src="js/views/auth.js"></script>
+  <script src="js/views/home.js"></script>
+  <script src="js/views/dashboard.js"></script>
+  <script src="js/views/academic.js"></script>
+  <script src="js/views/learning.js"></script>
+  <script src="js/views/opportunities.js"></script>
+  <script src="js/views/career.js"></script>
+  <script src="js/views/community.js"></script>
+
+  <!-- Router & Entry Point -->
+  <script src="js/app.js"></script>
+</body>
+</html>
